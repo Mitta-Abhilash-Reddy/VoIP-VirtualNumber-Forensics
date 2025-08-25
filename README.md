@@ -1,8 +1,8 @@
-# 🎯 VoIP Virtual Number Forensics Tool
+# VoIP Virtual Number Forensics Tool
 
 A powerful Python tool for analyzing VoIP call packet captures (`.pcap` files) to decode virtual phone numbers and extract critical call information.
 
-## 🌟 **What This Tool Does**
+## **What This Tool Does**
 
 - **Decodes Virtual Numbers**: Identifies and extracts virtual phone numbers from VoIP calls
 - **SIP Header Analysis**: Extracts key SIP headers (From, To, Call-ID, Contact, Via)
@@ -10,7 +10,7 @@ A powerful Python tool for analyzing VoIP call packet captures (`.pcap` files) t
 - **Call Pattern Analysis**: Identifies call patterns, anomalies, and network topology
 - **Comprehensive Reporting**: Generates detailed reports in JSON, CSV, and visual formats
 
-## 🚀 **Quick Start Guide**
+##  **Quick Start Guide**
 
 ### **Step 1: Download the Tool**
 ```bash
@@ -73,7 +73,7 @@ python enhanced_voip_analyzer.py "my_voip_calls.pcap"
 python example_usage.py "my_voip_calls.pcap"
 ```
 
-## 📊 **What You'll Get**
+## **What You'll Get**
 
 ### **Basic Analysis Output:**
 - `basic_analysis.json` - Detailed call data in JSON format
@@ -127,7 +127,7 @@ enhanced = EnhancedVoIPAnalyzer("your_file.pcap")
 enhanced.generate_enhanced_report("my_reports")
 ```
 
-## 📁 **File Structure**
+##  **File Structure**
 ```
 VoIP-VirtualNumber-Forensics/
 ├── voip_analyzer.py              # Basic VoIP analysis
@@ -144,7 +144,7 @@ VoIP-VirtualNumber-Forensics/
     └── anomalies_report.txt
 ```
 
-## 🎯 **Understanding the Output**
+## **Understanding the Output**
 
 ### **Call Information Extracted:**
 - **Virtual Numbers**: Phone numbers used in calls
@@ -160,7 +160,7 @@ VoIP-VirtualNumber-Forensics/
 - **Anomalies**: Unusual call patterns or security issues
 - **Call Flows**: Complete SIP message sequences
 
-## 🛠️ **Troubleshooting**
+##  **Troubleshooting**
 
 ### **Common Issues:**
 
@@ -203,14 +203,14 @@ python voip_analyzer.py "exact_filename.pcap"
 3. Verify all packages are installed: `pip list`
 4. Check the log files for detailed error messages
 
-## 🔒 **Security Considerations**
+## **Security Considerations**
 
 - **PCAP Files**: Only analyze files you trust
 - **IP Addresses**: Be aware of privacy implications
 - **Network Data**: Handle sensitive information carefully
 - **Output Files**: Secure generated reports appropriately
 
-## 📚 **Advanced Features**
+## **Advanced Features**
 
 ### **Custom Analysis Workflows:**
 ```python
@@ -229,7 +229,7 @@ print(f"Peak calling hour: {location_calls['time_patterns']['peak_hour']}")
 # The tool is designed to be modular for real-time packet capture
 ```
 
-## 🤝 **Contributing**
+## **Contributing**
 
 1. Fork the repository
 2. Create a feature branch
@@ -237,11 +237,11 @@ print(f"Peak calling hour: {location_calls['time_patterns']['peak_hour']}")
 4. Test thoroughly
 5. Submit a pull request
 
-## 📄 **License**
+##  **License**
 
 This project is open source. Feel free to use, modify, and distribute.
 
-## 🆘 **Support**
+## **Support**
 
 If you encounter issues:
 1. Check the troubleshooting section above
@@ -249,7 +249,7 @@ If you encounter issues:
 3. Ensure all dependencies are properly installed
 4. Verify your PCAP file format
 
-## 🎉 **Success Indicators**
+## **Success Indicators**
 
 You'll know it's working when you see:
 - ✅ "Analysis complete. Found X calls"
@@ -260,4 +260,4 @@ You'll know it's working when you see:
 
 ---
 
-**Happy VoIP Analysis! 🎯📞**
+**Happy VoIP Analysis! **
